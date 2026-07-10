@@ -1,0 +1,19 @@
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# node (for ts/js extensions)
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# PowerShell artifacts
+*.psd1.bak
